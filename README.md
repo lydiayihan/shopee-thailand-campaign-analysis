@@ -43,9 +43,9 @@ The three most important things a campaign strategy stakeholder should know:
 
 Discount generated around three times more GMV per day than a typical non-campaign day across every event. Most flash-sale campaigns ran below baseline, with only a few Q4 2025 events driving the mechanic's headline numbers. Whether flash-sale's strong 2025 results are repeatable or a one-year spike remains to be seen.
 
-**2. 31.9M THB in GMV is lost every year to cancellations at a rate identical to non-campaign days, and the platform cannot explain it.**
+**2. 31.9M THB in GMV was lost to cancellations and refunds over four years, and the platform cannot explain it.**
 
-Campaign leakage (25.77%) versus non-campaign leakage (25.00%) is a 0.77 percentage point gap, confirming campaigns do not cause the problem. But without cancellation reason codes, the platform has no data to act on. Every 1 percentage point reduction recovers 1.28M THB in realized GMV at zero additional cost.
+Campaign leakage (25.77%) versus non-campaign leakage (25.00%) is a 0.77 percentage point gap, confirming campaigns do not cause the problem. But without cancellation reason codes, the platform has no data to act on. A 1 percentage point lower rate would have recovered about 1.28M THB in realized GMV over the same four years.
 
 **3.Home and Electronics are the entire revenue engine of the campaign programme.**
 
@@ -176,7 +176,7 @@ The following notes document the analytical decisions, measurement definitions, 
     
     Daily non-campaign GMV is strongly right skewed (skew = 2.79), with a mean of 2,860,037 THB/day versus a median of 1,759,364 THB/day, a 63% gap. 
     
-    The median is used as the baseline for all lift calculations to avoid overstating campaign performance.
+    The median is used as the baseline because daily GMV is strongly right-skewed, so it better represents a typical day than the mean. Because the median is lower than the mean, the lift multipliers are higher than they would be against a mean baseline.
 
 - **Minimum Daily Volume Threshold:**           
 
